@@ -1,0 +1,26 @@
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editör ve IDE ayarları
+.vscode/
+.idea/
+*.swp
+
+# Gizli yapılandırma (şifre, API anahtarı vb.)
+.env
+.env.*
+config.local.php
+
+# Log, geçici ve yedek dosyalar
+*.log
+*.tmp
+*.bak
+*~
+
+# Arşivler (proje zip olarak değil, dosya olarak yüklenir)
+*.zip
+
+# Not: data/*.json dosyaları BİLEREK depoya eklenir.
+# Uygulama demo hesabı (users.json) ve sentetik örnek verilerle çalışır.
