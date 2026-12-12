@@ -1,0 +1,12 @@
+[
+    {"id": "e_a1b2c3d4e5f6", "amount": 850.75, "category": "alisveris", "date": "2026-12-02", "description": "Market alışverişi"},
+    {"id": "e_b2c3d4e5f6a1", "amount": 420, "category": "alisveris", "date": "2026-12-09", "description": "Market alışverişi"},
+    {"id": "e_c3d4e5f6a1b2", "amount": 1200, "category": "ulasim", "date": "2026-12-01", "description": "Aylık İzmirim Kart dolumu"},
+    {"id": "e_d4e5f6a1b2c3", "amount": 145.5, "category": "yemek", "date": "2026-12-05", "description": "Kampüs yemekhanesi"},
+    {"id": "e_e5f6a1b2c3d4", "amount": 380, "category": "eglence", "date": "2026-12-06", "description": "Sinema ve patlamış mısır"},
+    {"id": "e_f6a1b2c3d4e5", "amount": 690, "category": "fatura", "date": "2026-12-03", "description": "Telefon ve internet faturası"},
+    {"id": "e_a7b8c9d0e1f2", "amount": 310, "category": "egitim", "date": "2026-12-08", "description": "Ders kitabı"},
+    {"id": "e_b8c9d0e1f2a7", "amount": 2100, "category": "fatura", "date": "2026-11-04", "description": "Kira payı"},
+    {"id": "e_c9d0e1f2a7b8", "amount": 560, "category": "yemek", "date": "2026-11-15", "description": "Arkadaşlarla akşam yemeği"},
+    {"id": "e_d0e1f2a7b8c9", "amount": 240, "category": "saglik", "date": "2026-11-20", "description": "Eczane"}
+]
